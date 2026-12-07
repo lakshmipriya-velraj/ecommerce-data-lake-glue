@@ -224,3 +224,5 @@ __marimo__/
 
 data/
 spark-warehouse/
+
+profile_output.txt
