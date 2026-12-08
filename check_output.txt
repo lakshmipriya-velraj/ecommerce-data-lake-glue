@@ -1,0 +1,11 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[Stage 1:============================================>              (6 + 2) / 8]                                                                                +------+-------------+
+|orders|      revenue|
++------+-------------+
+| 96478|1.322149811E7|
++------+-------------+
+
+SUCCESS: The process with PID 27160 (child process of PID 23828) has been terminated.
+SUCCESS: The process with PID 23828 (child process of PID 5944) has been terminated.
+SUCCESS: The process with PID 5944 (child process of PID 14604) has been terminated.
