@@ -204,3 +204,4 @@ python -m pytest -v
 - The transformation rules are unit tested in `src/transforms.py`. The local scripts and the Glue job contain the same logic written inline, so merging them into one shared module is a natural improvement.
 - Tables are defined with SQL DDL. A crawler or job-level catalog updates would handle schema changes automatically.
 - The dataset is small (about 120 MB), so the performance benefits of partitioning are shown by scan size rather than by speed.
+
